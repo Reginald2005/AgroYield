@@ -1,0 +1,156 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Inter;
+}
+
+* {
+  box-sizing: border-box;
+  line-height: normal;
+  font-family: inherit;
+  margin: unset;
+}
+
+/* Voice Accessibility - Text Sizing */
+body.text-lg {
+  font-size: 1.125rem;
+}
+
+body.text-normal {
+  font-size: 1rem;
+}
+
+body.text-small {
+  font-size: 0.875rem;
+}
+
+/* Voice Accessibility - High Contrast Mode */
+html.high-contrast {
+  --text-foreground: #000000;
+  --bg-background: #ffffff;
+  --border-color: #000000;
+}
+
+html.high-contrast body {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+html.high-contrast a {
+  color: #0000ee;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+html.high-contrast button {
+  border: 2px solid #000000;
+  font-weight: bold;
+}
+
+html.high-contrast input,
+html.high-contrast textarea,
+html.high-contrast select {
+  border: 2px solid #000000;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+html.high-contrast h1,
+html.high-contrast h2,
+html.high-contrast h3,
+html.high-contrast h4,
+html.high-contrast h5,
+html.high-contrast h6 {
+  color: #000000;
+  font-weight: bold;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 0.5rem;
+}
+
+/* Screen reader only text */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Language-specific font sizes and adjustments */
+body.lang-en-IN {
+  font-size: 100%;
+  letter-spacing: 0;
+}
+
+body.lang-hi-IN {
+  font-size: 100%;
+  letter-spacing: 0;
+}
+
+body.lang-ta-IN {
+  font-size: 105%;
+  letter-spacing: 0.01em;
+}
+
+body.lang-te-IN {
+  font-size: 105%;
+  letter-spacing: 0.01em;
+}
+
+body.lang-mr-IN {
+  font-size: 100%;
+  letter-spacing: 0;
+}
+
+body.lang-gu-IN {
+  font-size: 102%;
+  letter-spacing: 0.01em;
+}
+
+body.lang-pa-IN {
+  font-size: 102%;
+  letter-spacing: 0.01em;
+}
+
+body.lang-kn-IN {
+  font-size: 105%;
+  letter-spacing: 0.01em;
+}
+
+/* Font family classes */
+.font-inter {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.font-devanagari {
+  font-family: 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.font-tamil {
+  font-family: 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.font-telugu {
+  font-family: 'Noto Sans Telugu', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.font-gujarati {
+  font-family: 'Noto Sans Gujarati', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.font-gurmukhi {
+  font-family: 'Noto Sans Gurmukhi', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.font-kannada {
+  font-family: 'Noto Sans Kannada', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Language transition animation */
+body {
+  transition: opacity 0.2s ease-in-out;
+}
