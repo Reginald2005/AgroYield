@@ -11,6 +11,8 @@ import TreatmentRankingsPage from './pages/treatment-rankings-fertilizer-pestici
 import RegionalIntelligenceCenter from './pages/regional-intelligence-center-location-specific-insights';
 import VoiceAssistantUI from "./components/VoiceAssistantUI";
 import { VoiceAccessibilityProvider } from "./context/VoiceAccessibilityContext";
+import AIDashboard from './pages/ai-dashboard';
+import SmartCropRecommendation from './pages/smart-crop-recommendation';
 
 const Routes = () => {
   return (
@@ -27,6 +29,8 @@ const Routes = () => {
         <Route path="/ai-ranking-engine-methodology-showcase" element={<AIRankingEngineMethodologyShowcase />} />
         <Route path="/treatment-rankings-fertilizer-pesticide-intelligence" element={<TreatmentRankingsPage />} />
         <Route path="/regional-intelligence-center-location-specific-insights" element={<RegionalIntelligenceCenter />} />
+        <Route path="/ai-dashboard" element={<AIDashboard />} />
+        <Route path="/smart-crop-recommendation" element={<SmartCropRecommendation />} />
         <Route path="*" element={<NotFound />} />
           </RouterRoutes>
           <VoiceAssistantUI />

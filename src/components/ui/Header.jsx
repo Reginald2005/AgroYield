@@ -18,6 +18,16 @@ const Header = () => {
       icon: 'Home'
     },
     {
+      name: 'AI Dashboard',
+      path: '/ai-dashboard',
+      icon: 'LayoutDashboard'
+    },
+    {
+      name: 'Crop Recommendation',
+      path: '/smart-crop-recommendation',
+      icon: 'Sprout'
+    },
+    {
       name: t('nav.aiRankings'),
       path: '/ai-ranking-engine-methodology-showcase',
       icon: 'TrendingUp'

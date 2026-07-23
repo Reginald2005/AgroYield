@@ -134,15 +134,17 @@ const HeroSection = () => {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button 
-                variant="default" 
-                size="lg"
-                iconName="TrendingUp"
-                iconPosition="left"
-                className="bg-primary hover:bg-primary/90 text-white px-8 py-4 text-lg font-semibold"
-              >
-                {t('home.hero_cta_primary')}
-              </Button>
+              <Link to="/ai-dashboard">
+                <Button
+                  variant="default"
+                  size="lg"
+                  iconName="TrendingUp"
+                  iconPosition="left"
+                  className="bg-primary hover:bg-primary/90 text-white px-8 py-4 text-lg font-semibold"
+                >
+                  {t('home.hero_cta_primary')}
+                </Button>
+              </Link>
               
               <Link to="/ai-ranking-engine-methodology-showcase">
                 <Button 

@@ -100,6 +100,24 @@ export function predictSustainability(crop, env) {
   return Math.round(water * 0.4 + carbon * 0.3 + chemical * 0.3);
 }
 
+// Fertilizer recommendation based on NPK deficit vs crop requirement
+export function recommendFertilizer(crop, env, soilNutrients = { n: 0, p: 0, k: 0 }) {
+  const nDeficit = Math.max(0, crop.nitrogen - soilNutrients.n);
+  const pDeficit = Math.max(0, crop.phosphorus - soilNutrients.p);
+  const kDeficit = Math.max(0, crop.potassium - soilNutrients.k);
+  // Common fertilizer sources
+  const urea = nDeficit > 0 ? Math.round((nDeficit / 0.46) * 10) / 10 : 0; // urea is 46% N
+  const ssp = pDeficit > 0 ? Math.round((pDeficit / 0.16) * 10) / 10 : 0; // SSP is 16% P
+  const mop = kDeficit > 0 ? Math.round((kDeficit / 0.60) * 10) / 10 : 0; // MOP is 60% K
+  const totalCost = Math.round(urea * 270 + ssp * 350 + mop * 1700); // ₹/bag approx
+  return {
+    urea, ssp, mop,
+    nDeficit, pDeficit, kDeficit,
+    totalCost,
+    explanation: `Apply ${urea} kg urea, ${ssp} kg SSP, ${mop} kg MOP to meet NPK deficits for ${crop.name}.`,
+  };
+}
+
 // Full recommendation with explainability
 export function recommend(env) {
   return allCropsRanked(env).map((r) => ({
