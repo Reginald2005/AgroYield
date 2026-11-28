@@ -61,7 +61,7 @@ const VoiceAssistantUI = () => {
             {/* Header */}
             <div className="flex items-center justify-between mb-4">
               <h3 className="text-sm font-semibold text-gray-900">Voice Assistant</h3>
-              <button
+              <button type="button"
                 onClick={() => setIsExpanded(false)}
                 className="p-1 hover:bg-gray-100 rounded-lg transition-colors"
                 aria-label="Close voice assistant"
@@ -108,7 +108,7 @@ const VoiceAssistantUI = () => {
             {/* Quick Action Buttons */}
             <div className="flex flex-col gap-2">
               {isSpeaking && (
-                <button
+                <button type="button"
                   onClick={() => {
                     stopSpeaking();
                   }}
@@ -120,7 +120,7 @@ const VoiceAssistantUI = () => {
                 </button>
               )}
 
-              <button
+              <button type="button"
                 onClick={() => {
                   readPage();
                   setIsExpanded(false);
@@ -132,7 +132,7 @@ const VoiceAssistantUI = () => {
                 Read This Page
               </button>
 
-              <button
+              <button type="button"
                 onClick={() => {
                   setShowHelpOverlay(true);
                   setIsExpanded(false);
@@ -171,7 +171,7 @@ const VoiceAssistantUI = () => {
               <span className="absolute inset-1 rounded-full bg-green-500 animate-pulse opacity-50" style={{ animationDelay: '0.2s' }}></span>
             </>
           )}
-          <button
+          <button type="button"
             onClick={handleMicClick}
             onMouseEnter={() => !isListening && setIsExpanded(true)}
             className={`relative w-16 h-16 rounded-full shadow-2xl flex items-center justify-center transition-all duration-200 font-semibold ${
@@ -277,7 +277,7 @@ const HelpOverlay = ({ onClose }) => {
         {/* Header */}
         <div className="sticky top-0 bg-gradient-to-r from-green-600 to-green-700 text-white p-6 flex items-center justify-between">
           <h2 className="text-2xl font-bold">Voice Control Help</h2>
-          <button
+          <button type="button"
             onClick={onClose}
             className="p-2 hover:bg-white/20 rounded-lg transition-colors"
             aria-label="Close help"
@@ -343,7 +343,7 @@ const HelpOverlay = ({ onClose }) => {
 
         {/* Footer */}
         <div className="sticky bottom-0 bg-gray-50 border-t border-gray-200 p-4 flex gap-3">
-          <button
+          <button type="button"
             onClick={() => {
               speak('Help closed');
               onClose();
@@ -352,7 +352,7 @@ const HelpOverlay = ({ onClose }) => {
           >
             Close Help
           </button>
-          <button
+          <button type="button"
             onClick={onClose}
             className="flex-1 px-4 py-2 bg-gray-200 text-gray-900 font-semibold rounded-lg hover:bg-gray-300 transition-colors"
           >
