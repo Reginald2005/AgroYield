@@ -69,7 +69,7 @@ const VoiceAssistant = ({ language = 'en-IN' }) => {
       {/* Transcript Popup */}
       {showPopup && transcript && (
         <div className="bg-white rounded-xl shadow-xl border border-gray-200 p-4 max-w-[280px] relative">
-          <button onClick={() => setShowPopup(false)} className="absolute top-2 right-2 text-gray-400 hover:text-gray-600">
+          <button type="button" onClick={() => setShowPopup(false)} className="absolute top-2 right-2 text-gray-400 hover:text-gray-600">
             <X size={14} />
           </button>
           <p className="text-xs text-gray-500 mb-1 font-medium">You said:</p>
@@ -81,7 +81,7 @@ const VoiceAssistant = ({ language = 'en-IN' }) => {
         {isListening && (
           <span className="absolute inset-0 rounded-full bg-primary animate-ping opacity-40"></span>
         )}
-        <button
+        <button type="button"
           onClick={() => {
             if (isListening) { recognitionRef.current?.stop(); }
             else { setTranscript(''); setShowPopup(true); recognitionRef.current?.start(); setIsListening(true); }
@@ -111,7 +111,7 @@ export const SpeakButton = ({ text, language = 'en-IN' }) => {
     window.speechSynthesis.speak(utterance);
   };
   return (
-    <button onClick={speak} className="inline-flex items-center text-primary hover:text-primary/70 transition-colors" title="Listen">
+    <button type="button" onClick={speak} className="inline-flex items-center text-primary hover:text-primary/70 transition-colors" title="Listen">
       {isSpeaking ? <VolumeX size={16} /> : <Volume2 size={16} />}
     </button>
   );
