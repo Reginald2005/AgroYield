@@ -239,13 +239,13 @@ const AIDashboard = () => {
         {/* Quick Links */}
         <div className="grid sm:grid-cols-3 gap-4 mt-8">
           <Link to="/crop-championship-center-interactive-rankings">
-            <Button variant="outline" fullWidth iconName="Trophy" iconPosition="left" className="justify-center">Crop Rankings</Button>
+            <Button type="button" variant="outline" fullWidth iconName="Trophy" iconPosition="left" className="justify-center">Crop Rankings</Button>
           </Link>
           <Link to="/treatment-rankings-fertilizer-pesticide-intelligence">
-            <Button variant="outline" fullWidth iconName="Beaker" iconPosition="left" className="justify-center">Treatment Intelligence</Button>
+            <Button type="button" variant="outline" fullWidth iconName="Beaker" iconPosition="left" className="justify-center">Treatment Intelligence</Button>
           </Link>
           <Link to="/regional-intelligence-center-location-specific-insights">
-            <Button variant="outline" fullWidth iconName="MapPin" iconPosition="left" className="justify-center">Regional Insights</Button>
+            <Button type="button" variant="outline" fullWidth iconName="MapPin" iconPosition="left" className="justify-center">Regional Insights</Button>
           </Link>
         </div>
       </main>
