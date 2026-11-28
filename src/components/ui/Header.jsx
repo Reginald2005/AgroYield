@@ -131,7 +131,7 @@ const Header = () => {
             
             {/* More Menu */}
             <div className="relative">
-              <button
+              <button type="button"
                 onClick={toggleMoreMenu}
                 className={`flex items-center space-x-2 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
                   secondaryNavItems?.some(item => isActivePath(item?.path))
@@ -190,7 +190,7 @@ const Header = () => {
           </div>
 
           {/* Mobile Menu Button */}
-          <button
+          <button type="button"
             onClick={toggleMobileMenu}
             className="lg:hidden p-2 rounded-lg text-gray-600 hover:text-primary hover:bg-gray-50 transition-colors duration-200"
           >
